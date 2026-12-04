@@ -1,112 +1,170 @@
-# bhavsarsakshi997-spec.github.io
- 
- <div align="center">
+&#x20;\<div align="center">
 
-# SAKSHI BHAVSAR
+\<img src="[https://capsule-render.vercel.app/api?type=venom&color=0:0B132B,50:1C3F75,100:6C63FF&height=220&section=header&text=SAKSHI%20BHAVSAR&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DATA%20ANALYST%20%7C%20BUSINESS%20INTELLIGENCE&descSize=18&descAlignY=58](https://capsule-render.vercel.app/api?type=venom\&color=0:0B132B,50:1C3F75,100:6C63FF\&height=220\&section=header\&text=SAKSHI%20BHAVSAR\&fontSize=48\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=DATA%20ANALYST%20%7C%20BUSINESS%20INTELLIGENCE\&descSize=18\&descAlignY=58)" width="100%"/>
 
-### DATA ANALYST | PORTFOLIO
+### Turning Raw Data into Meaningful Business Insights
 
-**Turning Data into Insights. Transforming Insights into Decisions.**
+*Data Analysis • Visualization • Reporting • Business Intelligence*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B132B,50:1C3F75,100:2563EB&height=8" width="100%"/>
+\<a href="YOUR_LINKEDIN_PROFILE_URL">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>\</a>
+\<a href="YOUR_GITHUB_PROFILE_URL">\<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
 
-</div>
+\</div>
 
 ---
 
-## 01. ABOUT ME
+## 👩‍💻 ABOUT ME
 
 Hello! I'm **Sakshi Bhavsar**, an aspiring Data Analyst currently studying Data Analytics.
 
-I enjoy working with data, discovering meaningful patterns, creating interactive dashboards, and presenting information through clear visualizations.
+I enjoy exploring datasets, identifying patterns, analyzing business performance, and transforming raw information into meaningful insights through dashboards and visualizations.
 
-My focus is on developing practical analytical skills and using data to understand business problems and support better decisions.
+I have worked on practical projects using Python, SQL, Microsoft Excel, Power BI, and Streamlit. Through these projects, I am developing my analytical thinking, technical knowledge, and ability to communicate data-driven insights.
 
-- **Field:** Data Analytics
-- **Current Status:** Currently Studying
-- **Interests:** Business Intelligence, Data Visualization & Reporting
-- **Tools:** Python, SQL, Excel, Power BI and Streamlit
+**My focus is to learn continuously, build practical projects, and grow as a Data Analyst.**
 
 ---
 
-## 02. TECHNICAL SKILLS
+## 🛠️ TECHNICAL SKILLS
 
-<div align="center">
+\<div align="center">
 
-| TECHNOLOGY | SKILLS & APPLICATIONS |
-|---|---|
-| **Python** | Data Analysis, Programming |
-| **SQL** | Data Retrieval, Queries, Database Management |
-| **Excel** | Data Cleaning, Formulas, PivotTables, Analysis |
-| **Power BI** | Data Visualization, Interactive Dashboards |
-| **Streamlit** | Interactive Data Applications |
+### Programming & Data Analysis
 
-</div>
+\<img src="[https://skillicons.dev/icons?i=python,mysql](https://skillicons.dev/icons?i=python,mysql)" />
 
----
+### Data Visualization & Business Intelligence
 
-## 03. FEATURED PROJECTS
+\<img src="[https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
+\<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>
 
-<div align="center">
+\</div>
 
-| NO. | PROJECT NAME | TECHNOLOGY | CATEGORY |
-|:---:|---|---|---|
-| 01 | Sales & Customer Intelligence Dashboard | Power BI | Business Intelligence |
-| 02 | Real Estate Price Analysis | Microsoft Excel | Real Estate Analytics |
-| 03 | COVID-19 Data Analysis | Python, Streamlit | Data Analytics |
-| 04 | Excel Data Analysis & Business Intelligence | Microsoft Excel | Business Intelligence |
-
-</div>
+| Skill Area              | Tools & Concepts                    |
+| ----------------------- | ----------------------------------- |
+| Programming             | Python                              |
+| Database                | SQL, Queries, Data Retrieval        |
+| Data Analysis           | Pandas, NumPy                       |
+| Data Visualization      | Matplotlib, Seaborn                 |
+| Spreadsheet Analysis    | Excel Formulas, PivotTables, Charts |
+| Business Intelligence   | Power BI, Interactive Dashboards    |
+| Application Development | Streamlit                           |
 
 ---
 
-## 04. EDUCATION & LEARNING
+## 📊 FEATURED PROJECTS
+
+*Explore my practical projects and the analytical skills demonstrated through them.*
+
+| No. | Project                                                               | Tools             | Project Focus                         |
+| :-: | --------------------------------------------------------------------- | ----------------- | ------------------------------------- |
+|  01 | [Sales & Customer Intelligence Dashboard](YOUR_POWER_BI_PROJECT_URL)  | Power BI          | Sales Performance & Customer Insights |
+|  02 | [Real Estate Price Analysis](YOUR_REAL_ESTATE_PROJECT_URL)            | Microsoft Excel   | Property Pricing & Location Analysis  |
+|  03 | [COVID-19 Data Analysis](YOUR_COVID_PROJECT_URL)                      | Python, Streamlit | COVID-19 Trends & Data Visualization  |
+|  04 | [Excel Data Analysis & Business Intelligence](YOUR_EXCEL_PROJECT_URL) | Microsoft Excel   | Sales & Customer Data Analysis        |
+
+### 🔍 Project Highlights
+
+**01. Sales & Customer Intelligence Dashboard — Power BI**
+
+- Interactive business intelligence dashboard
+- Sales performance and customer analysis
+- KPI cards, charts, and report navigation
+- Visual insights to support business decisions
+
+**02. Real Estate Price Analysis — Excel**
+
+- Analysis of 250 educational property records
+- Ahmedabad property and location comparison
+- PivotTables, formulas, and regression analysis
+- Property pricing insights and visual summaries
+
+**03. COVID-19 Data Analysis — Python & Streamlit**
+
+- Country-wise COVID-19 data exploration
+- Confirmed, recovered, and death case analysis
+- Trend charts and interactive visualizations
+- Streamlit-based data analysis application
+
+**04. Excel Data Analysis & Business Intelligence**
+
+- Data preparation and analysis
+- Excel formulas and PivotTables
+- Sales and customer performance analysis
+- Interactive dashboard and business reporting
+
+---
+
+## 🎯 CORE ANALYTICAL SKILLS
+
+\<div align="center">
+
+| DATA HANDLING       | ANALYSIS               | PRESENTATION            |
+| ------------------- | ---------------------- | ----------------------- |
+| Data Cleaning       | Pattern Identification | Interactive Dashboards  |
+| Data Preparation    | Trend Analysis         | Charts & Visualizations |
+| Data Transformation | Business Insights      | Reporting               |
+
+\</div>
+
+---
+
+## 🎓 EDUCATION & CONTINUOUS LEARNING
 
 **Data Analytics — Currently Studying**
 
-Developing knowledge and practical experience in:
+Currently developing practical knowledge in:
 
-- Data Analysis and Data Cleaning
-- Python and SQL
-- Microsoft Excel
+- Python for Data Analysis
+- SQL and Database Management
+- Microsoft Excel for Business Analysis
 - Power BI Dashboard Development
-- Data Visualization
-- Business Intelligence
+- Data Visualization and Reporting
+- Business Intelligence Concepts
+
+I believe consistent learning and hands-on practice are essential for becoming a successful Data Analyst.
 
 ---
 
-## 05. CAREER OBJECTIVE
+## 💼 CAREER OBJECTIVE
 
-To build a career in Data Analytics by continuously improving my technical knowledge, analytical thinking, and problem-solving abilities while working on practical data-driven projects.
+To begin my professional journey in Data Analytics, apply my technical and analytical skills to real-world business problems, and contribute to data-driven decision-making.
 
----
-
-## 06. CONNECT WITH ME
-
-I'm always interested in learning, collaborating, and connecting with people in the Data Analytics field.
-
-<div align="center">
-
-<a href="YOUR_LINKEDIN_PROFILE_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-1C3F75?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="YOUR_GITHUB_PROFILE_URL">
-<img src="https://img.shields.io/badge/GitHub-Follow-0B132B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+I am eager to learn from experienced professionals, work on meaningful projects, and continuously improve my analytical capabilities.
 
 ---
 
-<div align="center">
+## 📈 GITHUB ACTIVITY
 
-### SAKSHI BHAVSAR
+\<div align="center">
 
-**DATA ANALYST PORTFOLIO**
+\<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" width="48%"/> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" width="48%"/>
 
-*Learn • Analyze • Visualize • Grow*
+\<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" width="70%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C3F75,100:2563EB&height=100&section=footer" width="100%"/>
+\</div>
 
-</div>
+---
+
+## 🤝 CONNECT WITH ME
+
+I'm open to connecting with professionals, learning opportunities, collaborations, and entry-level opportunities in Data Analytics.
+
+\<div align="center">
+
+\<a href="YOUR_LINKEDIN_PROFILE_URL">\<img src="[https://img.shields.io/badge/LinkedIn-Sakshi%20Bhavsar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Sakshi%20Bhavsar-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>\</a>
+
+\<a href="YOUR_GITHUB_PROFILE_URL">\<img src="[https://img.shields.io/badge/GitHub-My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-My%20Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
+
+\</div>
+
+\<div align="center">
+
+### THANK YOU FOR VISITING MY PORTFOLIO!
+
+**Learn • Analyze • Visualize • Grow**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C3F75,100:6C63FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0B132B,50:1C3F75,100:6C63FF\&height=120\&section=footer)" width="100%"/>
+
+\</div>
